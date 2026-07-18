@@ -1,16 +1,43 @@
 ## Hi there 👋
+# Hi, I'm Farisa Ali 👋
 
-<!--
-**farisafali/farisafali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub!
 
-Here are some ideas to get you started:
+I'm a Clinical Pharmacist currently pursuing an M.S. in Bioinformatics & Computational Biology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌱 Currently Learning
+
+- Python
+- R Programming
+- Git & GitHub
+- Bioinformatics
+- Computational Biology
+- Machine Learning
+- Infectious Diseases
+- Critical Care Pharmacotherapy
+
+---
+
+## 🔬 Areas of Interest
+
+- Pharmacogenomics
+- Bioinformatics
+- Healthcare Data Science
+- Artificial Intelligence in Medicine
+- Precision Medicine
+
+---
+
+## 🎯 Current Goals
+
+- Build a strong GitHub portfolio
+- Complete my Master's degree
+- Contribute to open-source bioinformatics projects
+- Continue learning something new every day
+
+---
+
+Thank you for visiting my profile! 😊
+
